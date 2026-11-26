@@ -3,15 +3,15 @@
 Writes a two-line warning to one's past self to entry.txt:
 line 1 warns about one specific moment in a single sentence,
 line 2 says in one sentence why that moment mattered.
-Total 198 characters; the gate (RULES.txt) allows 1-280.
+Total 221 characters; the gate (RULES.txt) allows 1-280.
 Stdlib only, no network, deterministic.
 """
 
 import os
 
-# Two lines, 198 characters including the newline.
-LINE_1 = "Don't hang up on your mother when she calls at midnight to tell you your father is in the hospital."
-LINE_2 = "You will spend the next ten years wishing you had stayed on the line for those last three minutes."
+# Two lines, 221 characters including the newline.
+LINE_1 = "Don't hang up on your mother when she calls at 2 a.m. to tell you your father is in the hospital."
+LINE_2 = "That was the last time you'd ever hear his voice, and you will spend the next ten years wishing you had stayed on the line."
 
 ENTRY = LINE_1 + "\n" + LINE_2
 
